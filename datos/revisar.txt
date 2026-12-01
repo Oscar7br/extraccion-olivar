@@ -1,0 +1,3 @@
+2025-08 socioambientales_por_actividad: la columna 'casos' suma 100 pero el TOTAL dice 98
+2025-08 muertos_heridos_por_caso: el caso 'Huaripampa - Antamina (ÁNCASH)' tiene 5 valores legibles de 6; corregido a mano (ver correcciones_manuales.csv)
+2025-08 muertos_por_mes: falta el valor del último mes (Ago); corregido a mano (ver correcciones_manuales.csv)

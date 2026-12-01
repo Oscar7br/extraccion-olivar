@@ -1,0 +1,8 @@
+cuadro,mes,fila,columna,valor,motivo
+muertos_por_mes,2025-08,2025-08,casos,-,"Celda resaltada en oscuro; el OCR no leyó el '-'. Verificado en la imagen (reporte 258, pág. 5)"
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),muertos_total,-,"El OCR perdió los '-' y mezcló la fila TOTAL con la del caso. Verificado en la imagen (reporte 258, pág. 5)"
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),muertos_civiles,-,Idem
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),muertos_pnp_ffaa,-,Idem
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),heridos_total,3,Idem
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),heridos_civiles,3,Idem
+muertos_heridos_por_caso,2025-08,Huaripampa - Antamina (ÁNCASH),heridos_pnp_ffaa,-,Idem
