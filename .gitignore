@@ -19,3 +19,7 @@ env/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Transcripciones de radio: pueden contener letras de canciones (derechos de autor).
+# Se regeneran con scripts/transcribir_audios.py
+datos/transcripciones/
